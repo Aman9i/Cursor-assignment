@@ -59,16 +59,16 @@
         flex-direction: column;
     }
     .feature-card1{
-        width: 390px;
-        margin-left: 10px;
-        height: 530px;
+        width: 97%;
+        margin-left: 2px;
+        height:100%;
     }
     .feature-card-video1{
-        width: 390px;
-        padding-right: 30px;
+        width: 100%;
+        padding-right: 15px;
     }
     .feature-card-video2{
-        width: 390px;
-        padding-right: 30px;
+        width: 100%;
+        padding-right: 15px;
     }
 }

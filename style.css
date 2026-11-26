@@ -6,3 +6,7 @@
 body{
      background-color: #14120B;
 }
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
